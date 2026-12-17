@@ -7,3 +7,5 @@ A tiny program that writes one grandma text to `entry.txt` in
 forty casseroles.
 
 Run: `python3 main.py`
+
+Entry for [make.fun bounty](https://make.fun/bounty/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e).
